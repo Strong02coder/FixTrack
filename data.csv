@@ -1,0 +1,66 @@
+bill_no,bill_date,record_type,party_name,sr_no,service_category,description,quantity,unit,rate,line_amount,bill_subtotal,cgst,sgst,grand_total,status,invoice_format
+01/2025-2026,01-05-2025,sales,Bombay Hospital Trust,1,AC Operation,Labour charges for operating Airconditioning works at Birla Matushree Building,31,Session,1500,46500,46500,4185,4185,54870,active,handwritten
+02/2025-26,02.07.2025,sales,Satyam Collection,1,AMC,AMC of 5 Nos Unit Package A/C coil and filter cleaning V-belt change and gas charge (Apr-Jun 2025),3,Months,12500,37500,37500,3375,3375,44250,active,typewritten
+03/2025-26,02.07.2025,sales,Bombay Hospital Trust,1,AC Operation,Labour charges for operating Air Conditioning York Plant at Birla Matushree Building,12,Session,1500,18000,18000,1620,1620,21240,active,typewritten
+04/2025-26,02.07.2025,sales,Bombay Hospital Trust,1,AC Operation,Labour charges for operating Air Conditioning York Plant at Birla Matushree Building,30,Session,2750,82500,82500,7425,7425,97350,active,typewritten
+05/2025-26,02.07.2025,sales,Bombay Hospital Trust,1,Repair & Replacement,Repairing and replacement of Compressor Shaft Seal Assembly Compressor No.2 Birla Matushree Building,1,Job,13000,13000,13000,1170,1170,15340,active,typewritten
+06/2025-26,02.07.2025,sales,Bombay Hospital Trust,1,Testing,Testing Birla Matushree Plant (AC) - 4 sessions (Mar-May 2025),4,Session,1500,6000,6000,540,540,7080,cancelled,typewritten
+07/2025-26,02.07.2025,sales,Bombay Hospital Trust,1,Preventive Maintenance,Preventive Maintenance of Birla Hall A/C Plant AHU No.2 Cooling Tower No.1 and 2 Condenser Pumps (Apr-Jun 2025),1,Job,7500,7500,7500,675,675,8850,active,typewritten
+08/2025-26,05/09/2025,sales,Bombay Hospital Trust,1,AC Operation,Labour charges for operating Air Conditioning York Plant at Birla Matushree Building (Jul-Aug 2025),20,Session,2750,55000,55000,4950,4950,64900,active,typewritten
+09/2025-26,05.09.2025,sales,Bombay Hospital Trust,1,Testing,Testing Birla Matushree Plant (AC) dated 19.07.2025,1,Session,2750,2750,2750,247.5,247.5,3245,cancelled,typewritten
+10/09/2025,8.9.2025,sales,Kaushik Mechelectro Pvt. Ltd.,1,Inspection & Testing,Carrier Compressor inspection with parameter check at vessel (30.08.2025 and 01.09.2025),1,Job,12000,12000,12000,1080,1080,14160,active,typewritten
+11/2025-26,19.09.2025,sales,Bombay Hospital Trust,1,AC Operation,Labour charges for operating Air Conditioning York Plant at Birla Matushree Building,4,Session,2750,11000,11000,990,990,12980,active,typewritten
+12/2025/26,25.09.2025,sales,Bombay Hospital Trust,1,Installation & Ducting,Installation of 1.5 TR FCU (7079 KTR 1156 New Wing and MRC BH Building),3,Nos,3500,10500,63400,5706,5706,74812,active,typewritten
+12/2025/26,25.09.2025,sales,Bombay Hospital Trust,2,Installation & Ducting,Copper piping charges,20,,700,14000,63400,5706,5706,74812,active,typewritten
+12/2025/26,25.09.2025,sales,Bombay Hospital Trust,3,Installation & Ducting,Union and flare nut set charges,3,Set,800,2400,63400,5706,5706,74812,active,typewritten
+12/2025/26,25.09.2025,sales,Bombay Hospital Trust,4,Installation & Ducting,Dismantling of FCU,3,Nos,3000,9000,63400,5706,5706,74812,active,typewritten
+12/2025/26,25.09.2025,sales,Bombay Hospital Trust,5,Installation & Ducting,Fabrication of new ducting,3,Nos,5000,15000,63400,5706,5706,74812,active,typewritten
+12/2025/26,25.09.2025,sales,Bombay Hospital Trust,6,Installation & Ducting,Installation of canvas,3,Nos,1500,4500,63400,5706,5706,74812,active,typewritten
+12/2025/26,25.09.2025,sales,Bombay Hospital Trust,7,Installation & Ducting,Installation of sleeve,20,Nos,250,5000,63400,5706,5706,74812,active,typewritten
+12/2025/26,25.09.2025,sales,Bombay Hospital Trust,8,Installation & Ducting,Insulation of ducting,3,Nos,1000,3000,63400,5706,5706,74812,active,typewritten
+13/2025-26,2/10/2025,sales,CEAT Ltd (Bhandup Plant),1,AMC,Servicing of Voltas chiller compressor AMC gas charging and weekly leakage testing for 3 compressors,1,Job,61425,61425,97125,8741.25,8741.25,114607.5,active,handwritten
+13/2025-26,2/10/2025,sales,CEAT Ltd (Bhandup Plant),2,Compressor Overhaul,Major overhauling of Voltas compressor (5H80),1,Job,17850,17850,97125,8741.25,8741.25,114607.5,active,handwritten
+13/2025-26,2/10/2025,sales,CEAT Ltd (Bhandup Plant),3,Compressor Overhaul,Major overhauling of Voltas compressor,1,Job,17850,17850,97125,8741.25,8741.25,114607.5,active,handwritten
+14/2025/2026,2.10.2025,sales,Satyam Collection,1,AMC,AMC of 5 Nos Package Unit cooling tower cleaning and Unit No.3 blower motor bearing replacement (Jul-Sep 2025),3,Months,12500,37500,37500,3375,3375,44250,active,typewritten
+15/2025/2026,07.10.2025,sales,Satyam Collection,1,Repair & Replacement,Ductable unit condenser motor replacement,1,No,7500,7500,29100,2619,2619,34338,active,typewritten
+15/2025/2026,07.10.2025,sales,Satyam Collection,2,Repair & Replacement,Labour charges for motor dismantle installation testing commissioning and fault finding,1,Job,8000,8000,29100,2619,2619,34338,active,typewritten
+15/2025/2026,07.10.2025,sales,Satyam Collection,3,Repair & Replacement,NRV 4 inch dia with modification of M/S pipe,2,Nos,6800,13600,29100,2619,2619,34338,active,typewritten
+25/19763,10-10-2025,purchase,C. P. Valves Industry,1,Parts Purchase,HAM C.I. Dual Plate Check Valve 100 (HSN 84813000),2,Pcs,2015,4030,4030,362.7,362.7,4755,active,printed
+16/2025-26,13.10.2025,sales,Bombay Hospital Trust,1,Repair & Replacement,Ball Valve replacement and testing etc. (11th floor Room No.1156),2,Nos,1200,2400,4950,441,441,5782,active,typewritten
+16/2025-26,13.10.2025,sales,Bombay Hospital Trust,2,Repair & Replacement,Shut down charges (Night Shift),1,Job,2500,2500,4950,441,441,5782,active,typewritten
+17/2025-26,13.10.2025,sales,Bombay Hospital Trust,1,AC Operation,Labour charges for operating Air Conditioning York plant at Birla Matushree Building,11.5,Session,2750,31625,31625,2846.25,2846.25,37317.5,active,typewritten
+21438,12/11/25,purchase,Filko Engineering Company,1,Parts Purchase,VC4043C 2-way Resideo 5/8 inch 2-way valve,1,Pc,3000,3000,3000,270,270,3540,active,handwritten
+18/2025-26,1.12.2025,sales,Bombay Hospital Trust,1,AC Operation,Labour charges for operating Air Conditioning York Plant at Birla Matushree Building (Oct-Nov 2025),13,Session,2750,35750,35750,3217.5,3217.5,42185,active,typewritten
+19/2025-26,1.12.2025,sales,Bombay Hospital Trust,1,Preventive Maintenance,Preventive Maintenance of Birla Hall A/C Plant AHU No.2 Cooling Tower No.1 and 2 Condenser Pumps (Jul-Sep 2025),1,Job,7500,7500,7500,675,675,8850,active,typewritten
+20/2025/26,1.12.2025,sales,Bombay Hospital Trust,1,Installation & Ducting,Installation of new 1.5 TR FCU (Location 1171 and Laundry FCU Works),2,No,3500,7000,39100,3519,3519,46138,active,typewritten
+20/2025/26,1.12.2025,sales,Bombay Hospital Trust,2,Installation & Ducting,Copper piping labour charges,10,Mtr,700,7000,39100,3519,3519,46138,active,typewritten
+20/2025/26,1.12.2025,sales,Bombay Hospital Trust,3,Installation & Ducting,Union and Flare Nut set charges,2,Set,800,1600,39100,3519,3519,46138,active,typewritten
+20/2025/26,1.12.2025,sales,Bombay Hospital Trust,4,Installation & Ducting,Dismantling of FCU,2,No,3000,6000,39100,3519,3519,46138,active,typewritten
+20/2025/26,1.12.2025,sales,Bombay Hospital Trust,5,Installation & Ducting,Fabrication of new ducting 22 gauge,2,No,5000,10000,39100,3519,3519,46138,active,typewritten
+20/2025/26,1.12.2025,sales,Bombay Hospital Trust,6,Installation & Ducting,Insulation of Canvas,2,No,1500,3000,39100,3519,3519,46138,active,typewritten
+20/2025/26,1.12.2025,sales,Bombay Hospital Trust,7,Installation & Ducting,Insulation of Sleeve,10,Mtr,250,2500,39100,3519,3519,46138,active,typewritten
+20/2025/26,1.12.2025,sales,Bombay Hospital Trust,8,Installation & Ducting,Insulation of Ducting,2,No,1000,2000,39100,3519,3519,46138,active,typewritten
+21/2025/26,1.12.2025,sales,Bombay Hospital Trust,1,Welding & Piping,Labour charges for welding Steam Pump M/S Pipe (barrel nipple welding),1,Job,4000,4000,4000,360,360,4720,active,typewritten
+22/2025/26,1.12.2025,sales,Bombay Hospital Trust,1,Welding & Piping,Supply of Ball Valve (40mm Dia) Barrel Nipple and Elbow No.1 (Cooling Tower Birla Hall),1,Sett,1500,1500,4000,360,360,4720,active,typewritten
+22/2025/26,1.12.2025,sales,Bombay Hospital Trust,2,Welding & Piping,Labour charges for fitting Ball Valve welding with Barrel Nipple and Elbow,1,Job,2500,2500,4000,360,360,4720,active,typewritten
+23/2025/26,1.12.2025,sales,Bombay Hospital Trust,1,Repair & Replacement,Supply and fitting V Belt (B114) at Birla Hall A/C Plant AHU,3,Nos,1200,3600,3600,459,459,6018,active,typewritten
+23/2025/26,1.12.2025,sales,Bombay Hospital Trust,2,Repair & Replacement,Cooling tower foot valve supply and fitting (marked done previously),1,Set,1500,1500,3600,459,459,6018,excluded,typewritten
+24-2025-26,8.12.2025,sales,Deluxe Caterers Pvt. Ltd.,1,Valve & Piping Project,Supply of B/F valve (4 inch dia),8,Nos,5044,40352,233517,21016.53,21016.53,275550.06,active,typewritten
+24-2025-26,8.12.2025,sales,Deluxe Caterers Pvt. Ltd.,2,Valve & Piping Project,Supply of B/F valve (3 inch dia),13,Nos,3783,49179,233517,21016.53,21016.53,275550.06,active,typewritten
+24-2025-26,8.12.2025,sales,Deluxe Caterers Pvt. Ltd.,3,Valve & Piping Project,Supply of rubber bellow (4 inch dia),4,Nos,6305,25220,233517,21016.53,21016.53,275550.06,active,typewritten
+24-2025-26,8.12.2025,sales,Deluxe Caterers Pvt. Ltd.,4,Valve & Piping Project,Labour charges for both valves,21,Nos,2425,50925,233517,21016.53,21016.53,275550.06,active,typewritten
+24-2025-26,8.12.2025,sales,Deluxe Caterers Pvt. Ltd.,5,Valve & Piping Project,Labour charges for bellow,4,Nos,2716,10864,233517,21016.53,21016.53,275550.06,active,typewritten
+24-2025-26,8.12.2025,sales,Deluxe Caterers Pvt. Ltd.,6,Valve & Piping Project,Ancillary of B/F valve,21,Nos,485,10185,233517,21016.53,21016.53,275550.06,active,typewritten
+24-2025-26,8.12.2025,sales,Deluxe Caterers Pvt. Ltd.,7,Valve & Piping Project,Ancillary for bellow nut bolts and gasket,4,Nos,1164,4656,233517,21016.53,21016.53,275550.06,active,typewritten
+24-2025-26,8.12.2025,sales,Deluxe Caterers Pvt. Ltd.,8,Valve & Piping Project,3 Nos Elbow with Barrel Nipple,3,Nos,1164,3492,233517,21016.53,21016.53,275550.06,active,typewritten
+24-2025-26,8.12.2025,sales,Deluxe Caterers Pvt. Ltd.,9,Valve & Piping Project,NRV (3 inch dia) Supply,4,Nos,2326,9304,233517,21016.53,21016.53,275550.06,active,typewritten
+24-2025-26,8.12.2025,sales,Deluxe Caterers Pvt. Ltd.,10,Valve & Piping Project,NRV Labour charges,4,Nos,1455,5820,233517,21016.53,21016.53,275550.06,active,typewritten
+24-2025-26,8.12.2025,sales,Deluxe Caterers Pvt. Ltd.,11,Valve & Piping Project,Labour charges for welding elbow with M/S pipe,1,Job,4850,4850,233517,21016.53,21016.53,275550.06,active,typewritten
+24-2025-26,8.12.2025,sales,Deluxe Caterers Pvt. Ltd.,12,Valve & Piping Project,Transportation charges,1,Job,2910,2910,233517,21016.53,21016.53,275550.06,active,typewritten
+24-2025-26,8.12.2025,sales,Deluxe Caterers Pvt. Ltd.,13,Valve & Piping Project,Shutdown charges,2,Job,3395,6790,233517,21016.53,21016.53,275550.06,active,typewritten
+24-2025-26,8.12.2025,sales,Deluxe Caterers Pvt. Ltd.,14,Valve & Piping Project,Dr in B/F valve with labour charges,3,Nos,1940,4470,233517,21016.53,21016.53,275550.06,active,typewritten
+24-2025-26,8.12.2025,sales,Deluxe Caterers Pvt. Ltd.,15,Valve & Piping Project,Labour charges for welding extra elbow,1,Job,2500,2500,233517,21016.53,21016.53,275550.06,active,typewritten
+24-2025-26,8.12.2025,sales,Deluxe Caterers Pvt. Ltd.,16,Valve & Piping Project,Gate valve supply extra,1,No,2000,2000,233517,21016.53,21016.53,275550.06,active,typewritten
+25/2025-26,22.12.2025,sales,Satyam Collection,1,Welding & Piping,Labour charges and shutdown charges for replacement of NRV with M/S pipe welding etc.,1,Job,6500,6500,8000,720,720,9440,active,typewritten
+25/2025-26,22.12.2025,sales,Satyam Collection,2,Repair & Replacement,Electrician fault find out and rectified,1,Job,1500,1500,8000,720,720,9440,active,typewritten
+26/2025-26,22.12.2025,sales,Bombay Hospital Trust,1,AC Operation,Labour charges for operating Air conditioning York plant at Birla Matushree Building,5,Section,2750,13750,13750,1237.5,1237.5,16225,active,printed

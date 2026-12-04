@@ -5,15 +5,34 @@ import pandas as pd
 
 
 EXPECTED_COLUMNS = [
-  "job_id",
-  "date",
-  "service_type",
-  "equipment",
-  "issue",
-  "parts_cost",
-  "labour_cost",
+  "bill_no",
+  "bill_date",
+  "record_type",
+  "party_name",
+  "sr_no",
+  "service_category",
+  "description",
+  "quantity",
+  "unit",
+  "rate",
+  "line_amount",
+  "bill_subtotal",
+  "cgst",
+  "sgst",
+  "grand_total",
   "status",
-  "completion_hours"
+  "invoice_format"
+]
+
+NUMERIC_COLUMNS = [
+  "sr_no",
+  "quantity",
+  "rate",
+  "line_amount",
+  "bill_subtotal",
+  "cgst",
+  "sgst",
+  "grand_total"
 ]
 
 
@@ -35,10 +54,10 @@ def load_repair_data(file_path):
 
   if not path.exists():
     raise FileNotFoundError(
-      f"Repair data file not found: {path}"
+      f"Data file not found: {path}"
     )
 
-  data = pd.read_csv(path)
+  data = pd.read_csv(path, dtype={"bill_no": str, "bill_date": str})
   data = normalize_columns(data)
 
   missing_columns = [
@@ -51,5 +70,15 @@ def load_repair_data(file_path):
     raise ValueError(
       f"Missing columns: {', '.join(missing_columns)}"
     )
+
+  for col in NUMERIC_COLUMNS:
+    data[col] = pd.to_numeric(data[col], errors="coerce")
+
+  data["parsed_date"] = pd.to_datetime(
+    data["bill_date"],
+    dayfirst=True,
+    format="mixed",
+    errors="coerce"
+  )
 
   return data
